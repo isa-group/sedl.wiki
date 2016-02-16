@@ -7,4 +7,4 @@ The corresponding author of the language is therefore José Antonio Parejo Maest
 
 * E-mail: japarejo@us.es
 * Twitter:  [japarejo](https://twitter.com/japarejo)
-* Visiting him at [ETSII](http://www.informatica.us.es), [Office F1.56  Av. de la Reina Merecedes s/n, 41012, Sevilla, Spain](https://www.google.es/maps/@37.3577482,-5.9879806,20z).
+* Visiting him at [ETSII](http://www.informatica.us.es), [Office F1.56, Av. de la Reina Merecedes s/n, 41012, Sevilla, Spain](https://www.google.es/maps/@37.3577482,-5.9879806,20z).
