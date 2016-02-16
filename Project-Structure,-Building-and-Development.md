@@ -22,9 +22,11 @@ There are several additional projects that can be of interest for you if you wan
 
 ### SEDL Analyzer
 
-This [project](https://github.com/isa-group/SEDL-Analyzer) provides serveral utilities and operations to analyze SEDL documents. If you want to automate information extraction or
+This [project](https://github.com/isa-group/SEDL-Analyzer) provides serveral utilities and operations to analyze SEDL documents. If you want to automate the extraction of information or the processing of data based on SEDL documents, this is your [project](https://github.com/isa-group/SEDL-Analyzer).
 
 ### Charts4SEDL
+This [project](https://github.com/isa-group/Charts4SEDL) enables the specification of common charts (such as Histograms or BoxPlots) in SEDL documents as statistical analyses.
+Additionally, this project extends the capabilityes of the SEDL Analyzer as to computate and render those charts. You can see a demo of this module running at [EXEMPLAR](https://exemplar.us.es/demo/ChartsDemoWorkspace).
 
 # Building 
 
