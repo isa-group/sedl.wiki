@@ -47,11 +47,11 @@ First, you need to download the sources of the project or fork and pull it to yo
 
 Then you can build the project in several ways:
 
-1.  From the Command Line:
+From the Command Line:
 *   Open a shell and write `mvn clean install`, alternatively, if you use Eclipse you can build the project 
 *   Thats all!!! you will find the jar files corresponding to each module in its corresponding target folder.
 
-2. Using Eclipse:
+Using Eclipse:
 *   Install Eclipse for Java EE Developers version. It will save a lot of time. At least it would be necessary to have a maven plugin for Eclipse, eg: m2e - Maven Eclipse Integration.
 *   Import project: Import > Maven > Maven Existing Projects
 *   When you import the project conduct a mvn install: Right click on the Project > Run As > Maven install
