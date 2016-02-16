@@ -22,7 +22,7 @@ There are several additional projects that can be of interest for you if you wan
 
 ### SEDL Analyzer
 
-This project provides serveral utilities and operations to analyze SEDL documents. If you want to automate information extraction or
+This [project](https://github.com/isa-group/SEDL-Analyzer) provides serveral utilities and operations to analyze SEDL documents. If you want to automate information extraction or
 
 ### Charts4SEDL
 
