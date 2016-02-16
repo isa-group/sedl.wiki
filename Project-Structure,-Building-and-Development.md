@@ -11,15 +11,16 @@ This project defines the MetaModel of SEDL. It describes common information mode
 This project contains java clases that instantiate the metamodel described in the previous project. Specifically, it takes the XM-Schemas and uses JAXB to generate automatically the classes that represent the elements of such schemas (and consquently those of the MetaModel of SEDL). Additionally, it contain customizations and helper classes that support the creation of SEDL experimental descriptions as Java objects, loading and saving those objects information as files using differente syntaxes, etc.
 
 ### SEDL4People
-This project defines a plain text syntax for specifying the . In provides utilities for parsing and generating SEDL documents using the SEDL4People syntax. If you want to learnt those syntax and see several examples, please see the [SEDL Help](https://exemplar.us.es/ideas-sedl-language/language/help).
-
+This project defines a plain text syntax for specifying experiment descriptions according to the SEDL meta-model. Specifically, it provides utilities for parsing and generating SEDL documents using the SEDL4People syntax. If you want to learn those syntax and see several examples, please see the [SEDL Help](https://exemplar.us.es/ideas-sedl-language/language/help). The project uses [Antlr](http://www.antlr.org/) and [StringTemplate](http://www.stringtemplate.org/) for the parsing and marshalling of documents.
 
 ### SEDL4JSON
+This project provides mechanisms as to write and load SEDL experimental descriptions using JSON.
 
-### jLibSEDL
+### jLibSEDL: A minimal library for SEDL documents management.
+This project provides general purpose utilities for working with SEDL documents in Java. For instance, it contains classes that helps us to check if a document is a valid SEDL description (in any of the available syntaxes). It also allows to load such document as a Java object independently of the specific syntax used (SEDL4People, XML or JSON).
 
 ### SEDL Modules Manager:
-
+This project provides a modules managenement systems that makes SEDL extensible through the extension points provided in the metamodel. In this sense, it enables the creation of modules that extend the syntaxes of the languages, its metamodel, and even the operations that can be performed through the [SEDL analyzer](https://github.com/isa-group/SEDL-Analyzer).
 
 
 ## Companion Projects
@@ -38,6 +39,18 @@ Additionally, this project extends the capabilityes of the SEDL Analyzer as to c
 
 In order to build the project, you will need:
 *  The java development kit (JDK). This project requires a JDK version 1.6 at minimum (we have testes and compiled it with v1.7 and v1.8 without any problem)
-*  Maven.
+*  Maven. We recommend use version 3.0.3 or higher of mavn.
+
+How to build the project:
+First, you need to download the sources of the project or fork and pull it to your hard drive.
+Then you can build the project in several ways:
+1. From the Command Line:
+1.2. Open a shell and write `mvn clean install`, alternatively, if you use Eclipse you can build the project 
+1.3. Thats all!!! you will find the jar files corresponding to each module in its corresponding target folder.
+2. Using Eclipse:
+2.1. Install Eclipse for Java EE Developers version. It will save a lot of time. At least it would be necessary to have a maven plugin for Eclipse, eg: m2e - Maven Eclipse Integration.
+2.2. Import project: Import > Maven > Maven Existing Projects
+2.3. When you import the project conduct a mvn install: Right click on the Project > Run As > Maven install
+
 
 # Development
