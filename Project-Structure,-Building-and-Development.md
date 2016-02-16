@@ -42,9 +42,12 @@ In order to build the project, you will need:
 *  Maven. We recommend use version 3.0.3 or higher of mavn.
 
 How to build the project:
+
 First, you need to download the sources of the project or fork and pull it to your hard drive.
+
 Then you can build the project in several ways:
-1. From the Command Line:
+
+1.  From the Command Line:
 1.2. Open a shell and write `mvn clean install`, alternatively, if you use Eclipse you can build the project 
 1.3. Thats all!!! you will find the jar files corresponding to each module in its corresponding target folder.
 2. Using Eclipse:
