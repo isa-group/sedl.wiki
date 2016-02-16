@@ -15,3 +15,6 @@ SEDL support three different kinds of hypotheses: descriptive, differential and 
 
 ![](https://www.dropbox.com/s/325299czqjxxkcv/SEDL-Hypothesis-Metamodel.PNG?dl=1)
 
+
+The design of an experment in SEDL is described in the following diagram:
+![](https://www.dropbox.com/s/4rimcz6sbin50v5/SEDL-Design-Metamodel.PNG?dl=1)
