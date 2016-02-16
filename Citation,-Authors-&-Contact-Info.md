@@ -1,6 +1,6 @@
 # Citation
 
-# Contact Info
+# Authors & Contact Info
 
 SEDL was originally created by José Antonio Parejo Maestre, Sergio Segura Rueda, and Antonio Ruiz Cortés as part of the proposals of José Antonio's PhD. The authors are with the [Department of Computing Languages and Systems](http://www.lsi.us.es/) of the [University of Sevilla](http://www.us.es)
 The corresponding author of the language is therefore José Antonio Parejo Maestre, you can contact him using the following mechanisms:
