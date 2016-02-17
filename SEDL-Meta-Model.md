@@ -29,6 +29,10 @@ Additionally, the configuration can contain two optional elements: the experimen
 
 ![](https://www.dropbox.com/s/ssqp3d0w7n6g3je/SEDL-Configuration-Metamodel.PNG?dl=1)
 
-In SEDL an _Execution_ represents an specific conduction of an experiment performed along a period of time that generates a dataset that can be analysed using the intended analyses specified in the _ExperimentalDesgin_. Consequently, the _Execution_ can optionally contain a set of _AnalysisResult_.
+In SEDL an _Execution_ represents an specific conduction of an experiment performed along a period of time that generates a set of results. Those resultas are usually a file containing a dataset that can be analysed using the intended analyses specified in the _ExperimentalDesgin_. Consequently, the _Execution_ contains a set of _AnalysisResult_.
 
 ![](https://www.dropbox.com/s/0eyqc1yhyrn5tkt/SEDL-ExperimentalExecutions-metamodel.png?dl=1)
+
+The set of analysis, and analysis results that can be represented by SEDL are:
+
+![](https://www.dropbox.com/s/ngzlh50cspzy4sb/SEDL-ExperimentalAnalysis-metamodel.png?dl=0)
