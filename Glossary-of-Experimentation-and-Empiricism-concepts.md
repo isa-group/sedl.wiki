@@ -1,9 +1,19 @@
+# Conceptual Map about experimentation and empiricism concepts
+
+![](https://www.dropbox.com/s/5nhav6m3anurjor/ExperimentationConceptualMap.png?dl=1)
+
 # Glossary
+
+* **Accessible population (a.k.a. sampling frame)**: the set of experimental individuals that
+could participate in the experiment.
 
 * **Controlled Experiment**: A study in which an intervention is deliberately introduced in a controlled environment to observe its effect. [\[1\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#1)
 
 * **Experimental objects (a.k.a. experimental units, participants, or individuals)**: The experimental objects are the elements of interest that participate in a particular experiment. In the social and biological sciences, those objects are usually people, and are called participants or individuals. In computer science experimental objects are usually algorithm runs or programs.
 
+* **Experimental subjects (a.k.a. experimenters)**: the people who apply the methods,
+techniques or treatments to the experimental objects. In some cases, experimental subjects may influence the results of the experiments and therefore they must be controlled during the design of the experi-
+ment, i.e., experimental subject are treated as a variable.
 
 * **Experimentation**: a methodical procedure of actions and observations with
 the goal of empirically verifying or falsifying a hypothesis. [\[2\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#2)
@@ -12,8 +22,9 @@ the goal of empirically verifying or falsifying a hypothesis. [\[2\]](https://gi
 
 * **Target population**: The target population of an experiment is defined as the set of experimental objects
 to which we would like to generalize the conclusions obtained from the experiment,
-i.e., the subject of the hypothesis of the experiment.
+i.e., the subject of the hypothesis of the experiment. The target population of an experiment can be huge or even infinite, the researcher usually uses a sample of it in the experiment.
 
+* **Selected sample**: is the set of experimental objects (individuals) that actually participate in the experiment, it is taken from the accessible population, being a subset of the of the accesible population.
 
 # References
 ### [1]
