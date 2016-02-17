@@ -1,6 +1,6 @@
 # SEDL Meta-Model
 
-General view of an experiment. For us, a **basic experiment** comprises of _Context_, _Hypothesis_, _Design_, and _Configuration_. The _Configuration_ contains several _Execution_s, that can contain several _AnalysisResult_s.
+General view of an experiment. For us, a **basic experiment** comprises of _Context_, _Hypothesis_, _Design_, and _Configuration_. The _Configuration_ contains several _Execution_, that can contain several _AnalysisResult_.
 
 ![](https://www.dropbox.com/s/pws94lgkyf3764u/SEDL-Experiment-metamodel.png?dl=1)
 
