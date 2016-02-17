@@ -16,5 +16,16 @@ SEDL support three different kinds of hypotheses: descriptive, differential and 
 ![](https://www.dropbox.com/s/325299czqjxxkcv/SEDL-Hypothesis-Metamodel.PNG?dl=1)
 
 
-The design of an experment in SEDL is described in the following diagram:
+The _Design_ of an experment in SEDL specifies: the set of variables and constants (here called parameters) that are involved in an experiment, the populations of the experiment a description of the experimental individual, and the experimental design of the experiment. Note that the experimental desing describes the groups				that are created based on the population of the experiment and the sequence of treaments and measurements (named experimental protocol) that must be performed on each individual of each group in order to conduct the experiment.
 ![](https://www.dropbox.com/s/4rimcz6sbin50v5/SEDL-Design-Metamodel.PNG?dl=1)
+
+The _Design_ delegates the details about treatments, groups, intended analyses, and the experimental protocol on a class named _ExperimentalDesgin_. SEDL supports two different ways of specifying the experimental design: using a predefined experiment design (among a set of classical examples such as 			Factorials, Latin Squares,etc.), or defining a cutom design:
+
+![](https://www.dropbox.com/s/6wvgfeoc5nnayoh/SEDL-ExperimentalDesign-metamodel.png?dl=1)
+
+The _Configuration_ of an SEDL experiment is a description of the specific factors affecting a the set of its executions, along with the specific details about how will be provided the inputs and outputs of the experiment in that specific context. By dividing the set of factors affecting an experiment in design and configuration, we aim to maintain a general and unique experiment design among experimental replications. 
+In this sense, the experimental desigh should remain valid and consistent among replications in 		 order to allow the comparison of results and the identification of relevant variables in the context of the variable by comparing the results of multiple executions with different configurations.
+Additionally, the configuration can contain two optional elements: the experimental procedure,  		that especifies how the experiment should be conducted in the specific environment of the 		configuration, and a context of the configuration (since each replication of the experimentcould be performed by different experimenters in different organizations).
+
+![](https://www.dropbox.com/s/kwi10drxhwj3x7q/SEDL-ExperimentalConfigurations-metamodel.png?dl=1)
+
