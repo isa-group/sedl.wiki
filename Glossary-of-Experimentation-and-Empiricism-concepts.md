@@ -1,13 +1,19 @@
 # Glossary
 
-* **Controlled Experiment (a.k.a.Experiment)**: A study in which an intervention is deliberately intro-
-duced to observe its effect. [\[1\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#1)
+* **Controlled Experiment**: A study in which an intervention is deliberately introduced in a controlled environment to observe its effect. [\[1\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#1)
+
+* **Experimental objects (a.k.a. experimental units, participants, or individuals)**: The experimental objects are the elements of interest that participate in a particular experiment. In the social and biological sciences, those objects are usually people, and are called participants or individuals. In computer science experimental objects are usually algorithm runs or programs.
+
 
 * **Experimentation**: a methodical procedure of actions and observations with
 the goal of empirically verifying or falsifying a hypothesis. [\[2\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#2)
 
-
 * **Natural experiments (a.k.a. Observational studies)**: are studies where the cause usually cannot be manipulated i.e., there is not intervention, and the study contrasts a naturally occurring event such as the temperature of the ocean. [\[1\]](https://github.com/isa-group/SEDL/wiki/Glossary-of-Experimentation-and-Empiricism-concepts#1)
+
+* **Target population**: The target population of an experiment is defined as the set of experimental objects
+to which we would like to generalize the conclusions obtained from the experiment,
+i.e., the subject of the hypothesis of the experiment.
+
 
 # References
 ### [1]
