@@ -27,4 +27,5 @@ The _Configuration_ of an SEDL experiment is a description of the specific facto
 In this sense, the experimental desigh should remain valid and consistent among replications in 		 order to allow the comparison of results and the identification of relevant variables in the context of the variable by comparing the results of multiple executions with different configurations.
 Additionally, the configuration can contain two optional elements: the experimental procedure,  		that especifies how the experiment should be conducted in the specific environment of the 		configuration, and a context of the configuration (since each replication of the experimentcould be performed by different experimenters in different organizations).
 
-![](https://www.dropbox.com/s/kwi10drxhwj3x7q/SEDL-ExperimentalConfigurations-metamodel.png?dl=1)
+![](https://www.dropbox.com/s/ssqp3d0w7n6g3je/SEDL-Configuration-Metamodel.PNG?dl=1)
+
