@@ -1,6 +1,6 @@
 # SEDL Meta-Model
 
-General view of an experiment. For us, a **basic experiment** comprises of _Context_, _Hypothesis_, _Design_, and _Configuration_. The _Configuration_ contains several _Execution_, that can contain several _AnalysisResult_.
+According to the vision of SEDL. _Experiment_ is an abstract class to be extended by any domain-specific experiment. In order to support the description of domain-agnostic experiments, Experiment is also extended by the 'canonical' **BasicExperiment**, that describes all the details of the experiment using SEDL elements. A _**BasicExperiment**_ comprises of _Context_, _Hypothesis_, _Design_, and _Configuration_. The _Configuration_ contains several _Execution_, that can contain several _AnalysisResult_.
 
 ![](https://www.dropbox.com/s/pws94lgkyf3764u/SEDL-Experiment-metamodel.png?dl=1)
 
@@ -28,4 +28,3 @@ In this sense, the experimental desigh should remain valid and consistent among 
 Additionally, the configuration can contain two optional elements: the experimental procedure,  		that especifies how the experiment should be conducted in the specific environment of the 		configuration, and a context of the configuration (since each replication of the experimentcould be performed by different experimenters in different organizations).
 
 ![](https://www.dropbox.com/s/kwi10drxhwj3x7q/SEDL-ExperimentalConfigurations-metamodel.png?dl=1)
-
