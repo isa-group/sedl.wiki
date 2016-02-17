@@ -2,6 +2,9 @@
 
 ![](https://www.dropbox.com/s/5nhav6m3anurjor/ExperimentationConceptualMap.png?dl=1)
 
+# Taxonomy of Experimental Variables
+![](https://www.dropbox.com/s/2gvro2xe5kvitm4/TaxonomyOfVariables.png?dl=1)
+
 # Glossary
 
 * **Accessible population (a.k.a. sampling frame)**: the set of experimental individuals that
