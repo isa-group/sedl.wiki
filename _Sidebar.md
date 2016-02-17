@@ -4,3 +4,4 @@
 * [Project Structure, Building and Development]()
 * [Modularity and Extensibility](https://github.com/isa-group/SEDL/wiki/Modularity-and-Extensibility)
 * [Citation, Authors & Contact Info](https://github.com/isa-group/SEDL/wiki/Citation,-Authors-&-Contact-Info)
+* [Glossary of Experimentation and Empiricism concepts]()
