@@ -35,4 +35,4 @@ In SEDL an _Execution_ represents an specific conduction of an experiment perfor
 
 The set of analysis, and analysis results that can be represented by SEDL are:
 
-![](https://www.dropbox.com/s/ngzlh50cspzy4sb/SEDL-ExperimentalAnalysis-metamodel.png?dl=1)
+![](https://www.dropbox.com/s/n66akx9o6mit92l/SEDL-StatisticalAnalyses-Metamodel.PNG?dl=1)
