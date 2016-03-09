@@ -5,8 +5,8 @@ If your want to read an introduction to the language syntax with lots of example
 ## Why SEDL
 
 Replication is at the heart of the experimental paradigm and is considered to be the cornerstone of scientific knowledge [1]. However, according to several authors, current use and description of experiments can be greatly improved in several ways: 
-* **Replicability**: Most experiments published in prestigious scientific journals have not been replicated [2] and are not even replicable in any meaniful way [3].
-* **Tool Suppport**:
+* **Replicability**: Most experiments published in prestigious scientific journals have not been replicated [2] and are not even replicable in any meaniful way [3]. The root cause behind this absence of replicability is in the ambiguity and absence of relevant detais and appropriate information of papers [4]. 
+* **Tooling Suppport**:
 * **Cognitive Bias**:
 
 
@@ -16,4 +16,6 @@ Replication is at the heart of the experimental paradigm and is considered to be
 
 [2] - "Replication of Software Engineering Experiments". Natalia Juristo, Omar S. Gómez. Chapter of Empirical Software Engineering and Verification. Lecture Notes in Computer Science Volume 7007, 2012, pp 60-88
 
-[3] - Ian P. Gent: [The recomputation manifesto](http://www.recomputation.org/papers/Manifesto1_9479.pdf)
+[3] - "[The recomputation manifesto](http://www.recomputation.org/papers/Manifesto1_9479.pdf)" Ian P. Gent
+
+[4] - "A critical note on experimental research methodology in EC". Eiben, A. and Jelasity, M. Proceedings of Computational Intelligence the World on Congress on 1 (2002) 582–587
