@@ -13,5 +13,7 @@ Replication is at the heart of the experimental paradigm and is considered to be
 ## References
 
 [1] - "Understanding replication of experiments in software engineering: A classification".                                      Omar S. Gómez, Natalia Juristo, Sira Vegas.  Information and Software Technology. Volume 56, Issue 8, August 2014, Pages 1033–1048.
+
 [2] - "Replication of Software Engineering Experiments". Natalia Juristo, Omar S. Gómez. Chapter of Empirical Software Engineering and Verification. Lecture Notes in Computer Science Volume 7007, 2012, pp 60-88
+
 [3] - Ian P. Gent: [The recomputation manifesto](http://www.recomputation.org/papers/Manifesto1_9479.pdf)
