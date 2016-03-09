@@ -18,4 +18,4 @@ Replication is at the heart of the experimental paradigm and is considered to be
 
 [3] - "[The recomputation manifesto](http://www.recomputation.org/papers/Manifesto1_9479.pdf)" Ian P. Gent
 
-[4] - "A critical note on experimental research methodology in EC". Eiben, A. and Jelasity, M. Proceedings of Computational Intelligence the World on Congress on 1 (2002) 582–587
+[4] - "A critical note on experimental research methodology in EC". A. Eiben and M. Jelasity.  Proceedings of Computational Intelligence the World on Congress on 1 (2002) 582–587
