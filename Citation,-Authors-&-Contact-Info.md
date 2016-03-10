@@ -11,4 +11,4 @@ The corresponding author of the language is therefore José Antonio Parejo Maest
 * Twitter:  [japarejo](https://twitter.com/japarejo)
 * Visiting him at [ETSII](http://www.informatica.us.es), [Office F1.56, Av. de la Reina Merecedes s/n, 41012, Sevilla, Spain](https://www.google.es/maps/@37.3577482,-5.9879806,20z).
 
-We are also extremely thankful to [Prof. Natalia Juristo](https://github.com/isa-group/sedl-analyzer)
+We are also extremely thankful to [Prof. Natalia Juristo](https://github.com/isa-group/sedl-analyzer),, for her support an valuable comments.
