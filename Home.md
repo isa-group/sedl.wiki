@@ -2,7 +2,7 @@ Welcome to the SEDL project wiki! This is a brief Introduction to SEDL. The info
 
 If your want to read an introduction to the language syntax with lots of examples, you should visit the [SEDL module help on EXEMPLAR](https://exemplar.us.es/ideas-sedl-language/language/help). If you are searching for detailed information that SEDL documents , you can have a look an the [SEDL MetaModel](https://github.com/isa-group/SEDL/wiki/SEDL-Meta-Model).
 
-## Why SEDL
+## Why SEDL?
 
 Replication is at the heart of the experimental paradigm and is considered to be the cornerstone of scientific knowledge [1]. However, according to several authors, current use and description of experiments can be greatly improved in several ways: 
 * **Replicability**: Most experiments published in prestigious scientific journals have not been replicated [2] and are not even replicable in any meaniful way [3]. The root cause behind this absence of replicability is in the ambiguity and absence of relevant detais and appropriate information of papers [4]. 
