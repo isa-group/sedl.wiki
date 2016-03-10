@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/isa-group/SEDL/wiki/Introduction)
+* [Introduction](https://github.com/isa-group/SEDL/wiki)
 * [Structure of the language and Examples](https://exemplar.us.es/ideas-sedl-language/language/help)
 * [SEDL Meta-Model](https://github.com/isa-group/SEDL/wiki/SEDL-Meta-Model)
 * [Project Structure, Building and Development]()
