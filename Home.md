@@ -6,7 +6,7 @@ If your want to read an introduction to the language syntax with lots of example
 
 Replication is at the heart of the experimental paradigm and is considered to be the cornerstone of scientific knowledge [1]. However, according to several authors, current use and description of experiments can be greatly improved in several ways: 
 * **Replicability**: Most experiments published in prestigious scientific journals have not been replicated [2] and are not even replicable in any meaniful way [3]. The root cause behind this absence of replicability is in the ambiguity and absence of relevant detais and appropriate information of papers [4]. 
-* **Tooling Suppport**:
+* **Tooling Suppport**: The experimentation process support provided by the tools is partial and scattered, i.e. no tool provides support for the whole process and even some activities must be performed at hand. This situation loads on the shoulders of the experimenters the burden of managing the information flows of information, ensuring the consistency of the process and of the way in which each tools is used, validate that no information is lost along the process from one tool to other.
 * **Cognitive Bias**:
 
 
